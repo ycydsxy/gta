@@ -1,3 +1,5 @@
+
+
 # GTA - Go Task Async
 
 A lightweight and reliable asynchronous task and transaction message library for Golang.&nbsp;&nbsp;[🇺🇸English | [🇨🇳中文](README_zh-CN.md)]
@@ -106,7 +108,7 @@ All optional configurations and default values are as follows:
 |RunningTimeout | time.Duration | 30 minutes | determines how long an ongoing task will be considered abnormal|
 |WaitTimeout | time.Duration | waiting all the time | determines the longest execution time of the `Stop` function when a task is running |
 |ScanInterval | time.Duration | 5 seconds | determines the speed of scanning initialized task under normal circumstances|
-|InstantScanInvertal | time. Duration | 100 ms | determines the scan speed when there are unprocessed initialized tasks|
+|InstantScanInterval | time. Duration | 100 ms | determines the scan speed when there are unprocessed initialized tasks|
 |CtxMarshaler | CtxMarshaler | defaultCtxMarshaler | determines how context is serialized|
 |CheckCallback | func(logger Logger, abnormalTasks []Task) | defaultcheckcallback | determines how to handle the detected abnormal task|
 |DryRun | bool | false | dry run flag is used to test and determines whether to run without relying on the database|
@@ -156,4 +158,4 @@ You can use `WithDryRun(true)` to make the framework enter dry running mode to a
 
 ## License
 
-[MIT](https://github.com/ycydsxy/gta/blob/main/LICENSE) 
+[MIT](https://github.com/ycydsxy/gta/blob/main/LICENSE)
